@@ -1,0 +1,181 @@
+.therapy-header {
+  margin-bottom: 2rem;
+  animation: fadeUp 0.6s var(--ease-out) forwards;
+}
+
+.therapy-header h1 { margin-bottom: 0.5rem; }
+.therapy-header p { font-size: 1.05rem; max-width: 600px; }
+
+.back-link {
+  background: none;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  cursor: pointer;
+  transition: color 0.2s;
+  font-family: var(--font-body);
+}
+.back-link:hover { color: var(--royal-violet); }
+
+.booking-toast {
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  color: #34d399;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  animation: fadeUp 0.4s var(--ease-out);
+}
+
+.therapy-layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 2rem;
+  align-items: start;
+}
+
+.therapist-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.therapist-list h2 { margin-bottom: 1rem; }
+
+.therapist-card {
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+}
+
+.therapist-card.selected {
+  border-color: var(--royal-purple) !important;
+  background: rgba(139, 92, 246, 0.08) !important;
+}
+
+.therapist-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: rgba(139, 92, 246, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  flex-shrink: 0;
+}
+
+.therapist-info h3 { font-size: 1rem; margin-bottom: 0.15rem; }
+
+.therapist-title {
+  font-size: 0.8rem;
+  color: var(--royal-violet);
+  display: block;
+}
+
+.therapist-specialty {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  display: block;
+  margin-bottom: 0.375rem;
+}
+
+.therapist-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+/* Booking Panel */
+.booking-panel {
+  padding: 2rem;
+  position: sticky;
+  top: 80px;
+  animation: fadeUp 0.4s var(--ease-out);
+}
+
+.booking-panel h2 { font-size: 1.25rem; margin-bottom: 1.25rem; }
+
+.selected-therapist-preview {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.preview-avatar {
+  font-size: 2.5rem;
+}
+
+.selected-therapist-preview h3 { font-size: 1rem; }
+.selected-therapist-preview p { font-size: 0.8rem; color: var(--text-muted); }
+
+.therapist-bio {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+.availability { margin-bottom: 1.5rem; }
+.availability h4 { font-size: 0.85rem; margin-bottom: 0.5rem; color: var(--text-secondary); }
+
+.avail-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.avail-tag {
+  background: rgba(139, 92, 246, 0.1);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  border-radius: 8px;
+  padding: 0.375rem 0.75rem;
+  font-size: 0.75rem;
+  color: var(--royal-violet);
+}
+
+.booking-form { display: flex; flex-direction: column; gap: 1rem; }
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.form-group label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.form-group input,
+.form-group select {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 0.75rem;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: rgba(139, 92, 246, 0.5);
+}
+
+.form-group select option { background: #1a1f35; }
+
+.book-btn { width: 100%; justify-content: center; }
+.book-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+@media (max-width: 900px) {
+  .therapy-layout { grid-template-columns: 1fr; }
+  .booking-panel { position: static; }
+}

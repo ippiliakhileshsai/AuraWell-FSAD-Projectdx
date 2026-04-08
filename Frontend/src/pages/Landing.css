@@ -1,0 +1,235 @@
+.landing-container {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.landing-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(150px);
+  pointer-events: none;
+  transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.orb-a {
+  width: 600px; height: 600px;
+  top: -20%; right: -10%;
+}
+
+.orb-b {
+  width: 500px; height: 500px;
+  bottom: -15%; left: -10%;
+}
+
+.landing-top-bar {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 2rem;
+  z-index: 10;
+}
+
+.landing-brand {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.landing-dash-btn {
+  padding: 0.6rem 1.25rem;
+  font-size: 0.85rem;
+}
+
+.landing-hero {
+  text-align: center;
+  padding: 2rem 2rem 1rem;
+  z-index: 5;
+  animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.landing-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+  letter-spacing: -0.03em;
+}
+
+.gradient-text {
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.landing-subtitle {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Swiper */
+.swiper-wrapper-outer {
+  width: 100%;
+  max-width: 500px;
+  padding: 2rem 1rem 3rem;
+  z-index: 5;
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.feature-swiper {
+  width: 100%;
+  padding-bottom: 3rem;
+}
+
+.feature-swiper .swiper-pagination-bullet {
+  background: rgba(255, 255, 255, 0.3);
+  opacity: 1;
+  width: 10px;
+  height: 10px;
+  transition: all 0.3s;
+}
+
+.feature-swiper .swiper-pagination-bullet-active {
+  background: #8b5cf6;
+  width: 28px;
+  border-radius: 5px;
+  box-shadow: 0 0 12px rgba(139, 92, 246, 0.5);
+}
+
+.feature-slide {
+  background: rgba(15, 20, 40, 0.6);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  padding: 3rem 2.5rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.35s;
+  min-height: 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-slide:hover {
+  border-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-4px);
+}
+
+.slide-glow {
+  position: absolute;
+  top: -50%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.slide-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+  z-index: 2;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.slide-title {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.slide-subtitle {
+  color: var(--text-accent);
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 2;
+}
+
+.slide-desc {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.slide-stats {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 1rem;
+}
+
+.stat-badge {
+  display: inline-block;
+  padding: 0.375rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: white;
+  letter-spacing: 0.03em;
+}
+
+.slide-action {
+  position: relative;
+  z-index: 2;
+  color: var(--text-accent);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+.feature-slide:hover .slide-action {
+  color: #c4b5fd;
+}
+
+.landing-scroll-hint {
+  padding-bottom: 2rem;
+  z-index: 5;
+}
+
+.landing-scroll-hint span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+@media (max-width: 640px) {
+  .feature-slide { padding: 2rem 1.5rem; min-height: 320px; }
+  .slide-icon { font-size: 3rem; }
+  .landing-top-bar { padding: 1rem; }
+}

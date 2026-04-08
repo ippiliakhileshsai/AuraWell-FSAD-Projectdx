@@ -1,0 +1,145 @@
+.personalize-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-primary);
+  position: relative;
+  overflow: hidden;
+  padding: 2rem;
+}
+
+.personalize-orb {
+  position: absolute;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.12), transparent 70%);
+  top: -10%;
+  right: -10%;
+  pointer-events: none;
+}
+
+.personalize-content {
+  max-width: 700px;
+  width: 100%;
+  z-index: 2;
+}
+
+.personalize-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  animation: fadeUp 0.6s var(--ease-out) forwards;
+}
+
+.personalize-step {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--royal-violet);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.75rem;
+  background: rgba(139, 92, 246, 0.1);
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+}
+
+.personalize-header h1 {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  margin-bottom: 0.75rem;
+}
+
+.personalize-header p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.perspective-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.perspective-card {
+  background: rgba(15, 20, 40, 0.6);
+  border: 2px solid rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  padding: 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.35s var(--ease-out);
+  position: relative;
+}
+
+.perspective-card:hover {
+  border-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-4px);
+}
+
+.perspective-card.selected {
+  background: rgba(139, 92, 246, 0.08);
+  box-shadow: 0 0 30px rgba(var(--card-color), 0.15);
+}
+
+.perspective-check {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: white;
+  transition: all 0.3s;
+}
+
+.perspective-card.selected .perspective-check {
+  background: var(--card-color);
+  border-color: var(--card-color);
+}
+
+.perspective-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.perspective-card h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.perspective-card p {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.personalize-actions {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-skip {
+  background: none;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s;
+  font-family: var(--font-body);
+}
+
+.btn-skip:hover { color: var(--text-secondary); }
+
+@media (max-width: 640px) {
+  .perspective-grid { grid-template-columns: 1fr 1fr; }
+}

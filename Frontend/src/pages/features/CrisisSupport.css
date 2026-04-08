@@ -1,0 +1,139 @@
+.crisis-header {
+  margin-bottom: 2rem;
+  animation: fadeUp 0.6s var(--ease-out) forwards;
+}
+
+.crisis-alert-badge {
+  display: inline-block;
+  background: rgba(244, 63, 94, 0.1);
+  border: 1px solid rgba(244, 63, 94, 0.3);
+  border-radius: 9999px;
+  padding: 0.375rem 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fb7185;
+  margin-bottom: 1rem;
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.crisis-header h1 { margin-bottom: 0.5rem; }
+.crisis-header p { font-size: 1.05rem; color: var(--text-secondary); }
+
+.crisis-layout {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 2rem;
+  align-items: start;
+}
+
+.hotlines-section { padding: 2rem; margin-bottom: 2rem; }
+.hotlines-section h2 { margin-bottom: 1.25rem; }
+
+.hotlines-list { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.hotline-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background: rgba(244, 63, 94, 0.04);
+  border: 1px solid rgba(244, 63, 94, 0.1);
+  border-radius: 12px;
+  transition: all 0.3s;
+}
+
+.hotline-card:hover {
+  background: rgba(244, 63, 94, 0.08);
+  border-color: rgba(244, 63, 94, 0.2);
+}
+
+.hotline-info h3 { font-size: 0.95rem; margin-bottom: 0.15rem; }
+.hotline-avail { font-size: 0.75rem; color: var(--text-muted); }
+
+.hotline-number {
+  background: var(--gradient-rose);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: transform 0.2s;
+  white-space: nowrap;
+}
+
+.hotline-number:hover { transform: scale(1.05); color: white; }
+
+.coping-section h2 { margin-bottom: 1.25rem; }
+
+.coping-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.coping-card {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.coping-icon { font-size: 2rem; display: block; margin-bottom: 0.75rem; }
+.coping-card h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+.coping-card p { font-size: 0.82rem; line-height: 1.5; }
+
+/* Breathing Widget */
+.breathing-widget {
+  padding: 2rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.breathing-widget h2 { margin-bottom: 0.5rem; font-size: 1.15rem; }
+.breathing-desc { font-size: 0.85rem; margin-bottom: 1.5rem; }
+
+.breathing-active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.breath-circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.15), rgba(139, 92, 246, 0.05));
+  border: 2px solid rgba(139, 92, 246, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: breathPulse 4s ease-in-out infinite;
+}
+
+@keyframes breathPulse {
+  0%, 100% { transform: scale(0.9); border-color: rgba(139, 92, 246, 0.2); }
+  50% { transform: scale(1.1); border-color: rgba(139, 92, 246, 0.5); }
+}
+
+.breath-phase {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--royal-violet);
+}
+
+.breath-counter { font-size: 0.8rem; color: var(--text-muted); }
+
+.breathing-start { width: 100%; justify-content: center; }
+
+.reminder-card {
+  padding: 1.5rem;
+  text-align: center;
+}
+.reminder-card h3 { margin-bottom: 0.5rem; }
+.reminder-card p { font-size: 0.88rem; line-height: 1.7; }
+
+@media (max-width: 900px) {
+  .crisis-layout { grid-template-columns: 1fr; }
+  .coping-grid { grid-template-columns: 1fr; }
+}

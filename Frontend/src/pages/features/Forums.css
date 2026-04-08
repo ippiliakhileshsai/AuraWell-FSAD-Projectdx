@@ -1,0 +1,175 @@
+.forums-header { margin-bottom: 2rem; animation: fadeUp 0.6s var(--ease-out) forwards; }
+
+.forums-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.forums-title-row h1 { margin-bottom: 0.375rem; }
+.forums-title-row p { font-size: 1.05rem; }
+
+.new-post-form {
+  padding: 2rem;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  animation: fadeUp 0.4s var(--ease-out);
+}
+
+.new-post-form h3 { margin-bottom: 0; }
+
+.forum-input {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 0.75rem;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.forum-input:focus { border-color: rgba(139, 92, 246, 0.5); }
+.forum-input::placeholder { color: var(--text-muted); }
+
+.forum-textarea {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 0.75rem;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.forum-textarea:focus { border-color: rgba(139, 92, 246, 0.5); }
+.forum-textarea::placeholder { color: var(--text-muted); }
+
+.form-bottom {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.forum-select {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 0.625rem 0.875rem;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  outline: none;
+}
+
+.forum-select option { background: #1a1f35; }
+
+/* Posts */
+.forum-posts { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.forum-post {
+  padding: 1.25rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.post-vote {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  flex-shrink: 0;
+}
+
+.vote-btn {
+  background: none;
+  color: var(--text-muted);
+  font-size: 1rem;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  font-family: var(--font-body);
+}
+
+.vote-btn:hover { background: rgba(139, 92, 246, 0.1); color: var(--royal-violet); }
+
+.vote-count {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.post-main { flex: 1; cursor: pointer; min-width: 0; }
+
+.post-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.post-category {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--royal-violet);
+  background: rgba(139, 92, 246, 0.1);
+  padding: 0.15rem 0.5rem;
+  border-radius: 6px;
+}
+
+.post-author, .post-time {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.post-title { font-size: 1.05rem; margin-bottom: 0.375rem; }
+.post-content { font-size: 0.88rem; line-height: 1.5; }
+
+.post-actions { margin-top: 0.5rem; }
+.post-replies-count { font-size: 0.78rem; color: var(--text-muted); }
+
+/* Expanded */
+.post-expanded {
+  width: 100%;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle);
+  margin-top: 0.5rem;
+  animation: fadeUp 0.3s var(--ease-out);
+}
+
+.replies-section { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1rem; }
+
+.reply-item {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid rgba(139, 92, 246, 0.3);
+}
+
+.reply-item strong { font-size: 0.85rem; color: var(--text-primary); }
+.reply-item p { font-size: 0.85rem; margin-top: 0.25rem; }
+.reply-time { font-size: 0.7rem; color: var(--text-muted); }
+
+.reply-form { display: flex; gap: 0.5rem; }
+.reply-input { flex: 1; }
+.reply-btn { padding: 0.625rem 1rem; font-size: 0.85rem; }
+
+@media (max-width: 640px) {
+  .forums-title-row { flex-direction: column; }
+}
