@@ -1,28 +1,35 @@
 services:
   - type: web
-    name: aurawell-backend
+    name: aura-backend
     env: java
     plan: free
-    buildCommand: mvn clean install -DskipTests
-    startCommand: java -jar target/backend-1.0.0.jar
+    buildCommand: "./mvnw clean package"
+    startCommand: "java -jar target/*.jar"
     envVars:
-      - key: PORT
-        value: 8080
       - key: DATABASE_URL
         fromDatabase:
-          name: aurawell-db
+          name: aura-db
           property: connectionString
-      - key: DATABASE_USERNAME
-        fromDatabase:
-          name: aurawell-db
-          property: user
-      - key: DATABASE_PASSWORD
-        fromDatabase:
-          name: aurawell-db
-          property: password
 
 databases:
-  - name: aurawell-db
-    databaseName: aurawell_db
-    user: aurawell_user
+  - name: aura-db
+    plan: free
+
+
+
+    services:
+  - type: web
+    name: aura-backend
+    env: java
+    plan: free
+    buildCommand: "./mvnw clean package"
+    startCommand: "java -jar target/*.jar"
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: aura-db
+          property: connectionString
+
+databases:
+  - name: aura-db
     plan: free
