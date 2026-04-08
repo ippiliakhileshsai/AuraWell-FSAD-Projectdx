@@ -1,0 +1,2 @@
+#!/bin/bash
+java -jar target/backend-1.0.0.jar
